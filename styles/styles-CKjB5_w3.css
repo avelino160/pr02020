@@ -3,3 +3,4 @@
 
 #lovable-badge,#lovable-badge-close,a[href*="lovable.dev"],iframe[src*="lovable.dev"],div[style*="Edit with Lovable"],.lovable-badge{display:none!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important;position:absolute!important;z-index:-9999!important}
 @media (width>900px){.bonus-grid{grid-template-columns:repeat(6,1fr)}.bonus-grid .bonus-card{grid-column:span 2}.bonus-grid .bonus-card:nth-child(4){grid-column:2/span 2}.bonus-grid .bonus-card:nth-child(5){grid-column:4/span 2}}
+.price-features li.excluded{color:var(--muted-foreground);opacity:.75}.price-features li.excluded svg{color:#c96b6b}
